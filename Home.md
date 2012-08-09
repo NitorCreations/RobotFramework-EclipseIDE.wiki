@@ -8,7 +8,7 @@ An Eclipse IDE plugin for the [Robot Framework test automation tool](https://cod
 
 # Features
 
-* Support for .txt files only
+* Support for .txt files using the "two spaces or tab" format
 * Syntax coloring
 * Hyperlinks to keyword definitions
 * Hyperlinks to global variable definitions
@@ -17,3 +17,7 @@ An Eclipse IDE plugin for the [Robot Framework test automation tool](https://cod
 * Code completion for keyword calls
 * Code completion for global variables
 * Error checking (experimental)
+
+# Requirements
+
+* Eclipse 3.7+ (earlier might work, untested)
