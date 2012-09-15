@@ -1,9 +1,7 @@
 
 ## Opening files with Robot IDE
 
-Right click a file in project explorer and select 
-      Open with
-      	   Robot Framework Textfile Editor
+Right click a file in project explorer and select __Open with - Robot Framework Textfile Editor__
 
 The opened text file now has syntax highlighting and content assistant for variables and keywords.
 
