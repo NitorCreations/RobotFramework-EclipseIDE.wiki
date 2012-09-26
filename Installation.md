@@ -1,6 +1,8 @@
-Download the Robot IDE jar file and copy it to your Eclipse's plugin directory. You can find the plugin directory under your Eclipse installation directory, eg. <code>~/eclipse/plugins</code>
+Download the [Robot IDE jar file](https://github.com/downloads/NitorCreations/RobotFramework-EclipseIDE/com.nitorcreations.robotframework.eclipseide_1.0.6.SNAPSHOT.jar) (direct link). You can also download the <code>jar</code> -file from our [downloads](downloads) page.). 
 
-Restart your Eclipse and you can now open files with Robot IDE.
+Close your Eclipse and copy the <code>jar</code> -file to your Eclipse's plugin directory. You can find the plugin directory under your Eclipse installation directory, eg. <code>~/eclipse/plugins</code>.
+
+Restart your Eclipse and you can now open files with Robot IDE. See [usage](wiki/Usage) for more information about using the plugin.
 
 ### Uninstalling
 
