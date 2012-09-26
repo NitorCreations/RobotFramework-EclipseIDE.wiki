@@ -24,8 +24,8 @@ An Eclipse IDE plugin for the [Robot Framework test automation tool](https://cod
 
 # Installation
 
-See [Installation instructions](Installation).
+See [Installation instructions](wiki/Installation).
 
 # Usage
 
-See [Usage](Usage).
+See [Usage](wiki/Usage).
