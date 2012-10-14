@@ -29,3 +29,5 @@ We have pre-created index files for some libraries and they are included in the 
 ## Navigation
 
 The editor supports hyperlinks for navigation. Use <code>Ctrl-LeftMouseClick</code> (or similar) to navigate to the definition of the keyword or variable the mouse points at. If the editor does not recognize where the keyword is defined (missing "Resource" statement) or if it is defined in a library (in which case the source is typically not available), a hyperlink does not appear and nothing happens. Similarly hyperlinks to locally defined variables (inside test case or keyword) are not supported at the moment.
+
+File references in Resource or Variable settings in the Settings section are also hyperlinked.
