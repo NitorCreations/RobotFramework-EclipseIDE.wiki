@@ -1,8 +1,14 @@
 ## Opening files with Robot IDE
 
-Right click a file in project explorer and select <code>Open with - Robot Framework Textfile Editor</code>
+Right click a file in project explorer and select <code>Open With - Robot Framework Textfile Editor</code>
 
 The opened text file now has syntax highlighting and content assistant for variables and keywords.
+
+### Setting Robot editor as default *.txt editor
+
+If most of your *.txt files in your workspace are robot test suites, you might want to consider setting the Robot editor as the default editor for *.txt files.
+
+To do this, choose Window > Preferences from the menu, navigate to General > Editors > File Associations, choose *.txt from the upper list, choose "Robot Framework Textfile Editor" from the lower list, click the "Default" button and finally click OK. After this, to open non-robot test suites as with the regular text editor, right click the file and choose Open With > Text Editor. Once a specific editor has been chosen with the "Open With" procedure, eclipse remembers the editor you used for that file, so you will only have to do it once per file.
 
 ## Content Assistant
 
