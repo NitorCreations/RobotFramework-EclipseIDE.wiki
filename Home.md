@@ -20,7 +20,7 @@ An Eclipse IDE plugin for the [Robot Framework test automation tool](https://cod
 
 # Requirements
 
-* Eclipse 3.7+ (earlier might work, untested)
+* Eclipse Indigo (3.7) or later (earlier might work, untested)
 
 # Installation
 
