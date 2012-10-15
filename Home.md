@@ -29,3 +29,7 @@ See [Installation instructions](wiki/Installation).
 # Usage
 
 See [Usage](wiki/Usage).
+
+# License
+
+The editor and [its code](https://github.com/NitorCreations/RobotFramework-EclipseIDE) is released under the [Apache License 2.0](https://github.com/NitorCreations/RobotFramework-EclipseIDE/blob/master/LICENSE).
