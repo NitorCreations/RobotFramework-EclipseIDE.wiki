@@ -2,7 +2,7 @@ Welcome to the RobotFramework-EclipseIDE wiki!
 
 # What is RobotFramework-EclipseIDE
 
-An Eclipse IDE plugin for the [Robot Framework test automation tool](https://code.google.com/p/robotframework/)
+An Eclipse IDE plugin for the [Robot Framework test automation tool](https://code.google.com/p/robotframework/) developed by [Nitor Creations Oy](http://nitorcreations.com/).
 
 [Robot Framework User Guide](https://robotframework.googlecode.com/hg/doc/userguide/RobotFrameworkUserGuide.html?r=2.6.2#behavior-driven-style)
 
