@@ -33,3 +33,14 @@ See [Usage](wiki/Usage).
 # License
 
 The editor and [its code](https://github.com/NitorCreations/RobotFramework-EclipseIDE) is released under the [Apache License 2.0](https://github.com/NitorCreations/RobotFramework-EclipseIDE/blob/master/LICENSE).
+
+# Bugs, enhancements, ideas, questions, patches etc.
+
+Bug reports, requests for enhancement, ideas, questions patches etc are [all tracked here]{issues}.
+
+# Contact
+
+Ways to stay in contact:
+
+* IRC: Channel #robotide on the Freenode IRC network (irc.freenode.net)
+* Issue tracking: See above section
