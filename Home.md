@@ -36,7 +36,7 @@ The editor and [its code](https://github.com/NitorCreations/RobotFramework-Eclip
 
 # Bugs, enhancements, ideas, questions, patches etc.
 
-Bug reports, requests for enhancement, ideas, questions patches etc are [all tracked here]{issues}.
+Bug reports, requests for enhancement, ideas, questions patches etc are [all tracked here](issues).
 
 # Contact
 
