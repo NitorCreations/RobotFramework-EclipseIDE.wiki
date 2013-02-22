@@ -1,10 +1,16 @@
 Welcome to the RobotFramework-EclipseIDE wiki!
 
+# News
+
+* Version 1.1.0 released 2013-02-25. See [Installation instructions](wiki/Installation) and [Release notes](wiki/ReleaseNotes).
+
 # What is RobotFramework-EclipseIDE
 
 An Eclipse IDE plugin for the [Robot Framework test automation tool](https://code.google.com/p/robotframework/) developed by [Nitor Creations Oy](http://nitorcreations.com/).
 
-[Robot Framework User Guide](https://robotframework.googlecode.com/hg/doc/userguide/RobotFrameworkUserGuide.html?r=2.6.2#behavior-driven-style)
+Robot Framework is a generic test automation framework for acceptance testing and acceptance test-driven development (ATDD). [Acceptance Test-Driven Development](http://testobsessed.com/2008/12/acceptance-test-driven-development-atdd-an-overview/) is a process used to construct executable requirements before the implementation starts.
+
+This plugin helps you to write tests with Robot Framework directly from the comfort of your Eclipse IDE.
 
 # Features
 
@@ -16,7 +22,7 @@ An Eclipse IDE plugin for the [Robot Framework test automation tool](https://cod
 * Hyperlinks to variable files
 * Code completion for keyword calls
 * Code completion for global variables
-* Error checking (experimental)
+* Error checking (experimental, undocumented)
 
 # Requirements
 
@@ -29,6 +35,10 @@ See [Installation instructions](wiki/Installation).
 # Usage
 
 See [Usage](wiki/Usage).
+
+* Release notes
+
+See [Release notes](wiki/ReleaseNotes).
 
 # License
 
