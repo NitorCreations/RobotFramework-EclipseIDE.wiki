@@ -1,5 +1,10 @@
 # Release Notes
 
+## 1.1.1 2013-03-11
+
+* Issues implemented/fixed:
+ * [#51](https://github.com/NitorCreations/RobotFramework-EclipseIDE/issues/51) - Fix exception that occured in MS Windows when hitting Ctrl-space in empty file
+
 ## 1.1.0 2013-02-25
 
 * Issues implemented/fixed:
