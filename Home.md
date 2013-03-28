@@ -50,7 +50,7 @@ See [Release notes](wiki/ReleaseNotes).
 2. Modify the source
 3. Create a pull request :)
 
-For a little more detailed description, see [Contributing to the RobotFramework EclipseIDE project](Contributing to the RobotFramework EclipseIDE project).
+For a little more detailed description, see [Contributing to the RobotFramework EclipseIDE project](wiki/Contributing to the RobotFramework EclipseIDE project).
 
 # License
 
