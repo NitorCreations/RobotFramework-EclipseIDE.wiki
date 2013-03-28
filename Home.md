@@ -24,6 +24,10 @@ This plugin helps you to write tests with Robot Framework directly from the comf
 * Code completion for global variables
 * Error checking (experimental, undocumented)
 
+# Screenshots
+
+[[RobotIDE-screenshot.png]]
+
 # Requirements
 
 * Eclipse Indigo (3.7) or later (earlier might work, untested)
