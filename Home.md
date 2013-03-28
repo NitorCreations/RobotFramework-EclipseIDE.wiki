@@ -44,6 +44,14 @@ See [Usage](wiki/Usage).
 
 See [Release notes](wiki/ReleaseNotes).
 
+# Contributing to this project
+
+1. Fork this project
+2. Modify the source
+3. Create a pull request :)
+
+For a little more detailed description, see [Contributing to the RobotFramework EclipseIDE project](Contributing to the RobotFramework EclipseIDE project).
+
 # License
 
 The editor and [its code](https://github.com/NitorCreations/RobotFramework-EclipseIDE) is released under the [Apache License 2.0](https://github.com/NitorCreations/RobotFramework-EclipseIDE/blob/master/LICENSE).
