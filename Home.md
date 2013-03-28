@@ -25,6 +25,7 @@ This plugin helps you to write tests with Robot Framework directly from the comf
 * Error checking (experimental, undocumented)
 
 # Screenshots
+## 1.2.0
 
 [[RobotIDE-screenshot.png]]
 
