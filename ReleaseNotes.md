@@ -1,5 +1,10 @@
 # Release Notes
 
+## 1.2.0 2013-03-28
+
+* Issues implemented/fixed:
+ * [#36](https://github.com/NitorCreations/RobotFramework-EclipseIDE/issues/36) - Add syntax coloring preferences, improve default colors.
+
 ## 1.1.1 2013-03-11
 
 * Issues implemented/fixed:
