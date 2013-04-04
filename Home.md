@@ -65,6 +65,7 @@ Bug reports, requests for enhancement, ideas, questions patches etc are [all tra
 
 Ways to stay in contact:
 
-* IRC: Channel #robotide on the Freenode IRC network (irc.freenode.net)
- * [Access IRC through web chat](http://webchat.freenode.net/?channels=robotide)
+* IRC: on the Freenode IRC network (irc.freenode.net)
+ * Users: `#robotframework` - [access IRC through web chat](http://webchat.freenode.net/?channels=robotframework)
+ * Developers: `#robotide` - [access IRC through web chat](http://webchat.freenode.net/?channels=robotide)
 * Issue tracking: See above section
