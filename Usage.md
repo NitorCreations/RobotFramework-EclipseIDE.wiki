@@ -24,7 +24,7 @@ Currently the robot editor does not automatically detect available keywords and 
 
 The index file format is simply a text file with one keyword or variable per line. They should be put in a directory called "robot-indices" directly below the root of the eclipse project your robot test suite files reside in. The file name should be _LibraryName_.index. For supporting keywords and variables built into the Robot Framework itself the filename should be BuiltIn.index.
 
-We have pre-created index files for some libraries and they are included in the git repository. You can [browse them here](https://github.com/NitorCreations/RobotFramework-EclipseIDE/tree/master/plugin/robot-indices). Please note that the versioned directory names exist in the git repository only to allow for storing multiple versions of the same library. So [robot-indices/RobotFramework-2.6.3/BuiltIn.index](https://raw.github.com/NitorCreations/RobotFramework-EclipseIDE/master/robot-indices/RobotFramework-2.6.3/BuiltIn.index) should go into <code>MyEclipseRobotProject/robot-indices/BuiltIn.index</code> in your project.
+We have pre-created index files for some libraries and they are included in the git repository. You can [browse them here](https://github.com/NitorCreations/RobotFramework-EclipseIDE/tree/master/plugin/robot-indices). Please note that the versioned directory names exist in the git repository only to allow for storing multiple versions of the same library. So [robot-indices/RobotFramework-2.6.3/BuiltIn.index](https://github.com/NitorCreations/RobotFramework-EclipseIDE/blob/master/plugin/robot-indices/RobotFramework-2.6.3/BuiltIn.index) should go into <code>MyEclipseRobotProject/robot-indices/BuiltIn.index</code> in your project.
 
 ## Navigation
 
