@@ -2,7 +2,7 @@ Welcome to the RobotFramework-EclipseIDE wiki!
 
 # News
 
-* Version 1.2.0 released 2013-03-28. See [Installation instructions](wiki/Installation) and [Release notes](wiki/ReleaseNotes).
+* Version 1.3.0 released 2013-09-05. See [Installation instructions](wiki/Installation) and [Release notes](wiki/ReleaseNotes).
 
 # What is RobotFramework-EclipseIDE
 

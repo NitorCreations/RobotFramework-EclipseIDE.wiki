@@ -1,5 +1,18 @@
 # Release Notes
 
+## 1.3.0 2013-09-05
+
+* Issues implemented/fixed:
+ * [#9](https://github.com/NitorCreations/RobotFramework-EclipseIDE/issues/9) - Preference pages now considered implemented.
+ * [#12](https://github.com/NitorCreations/RobotFramework-EclipseIDE/issues/12) - Content assist Ctrl-space completion improvements. New completion features:
+  * Complete table names (*Variables *Keywords etc - formatting editable by new preference page)
+  * Complete setting keys in *Settings table (Test Setup, Documentation etc)
+  * Complete undefined keywords in *Kewords table (i.e. some local test case / keyword refers to a keyword that cannot be found - this way it's easy to implement them by just hitting ctrl-space on an empty line)
+ * [#51](https://github.com/NitorCreations/RobotFramework-EclipseIDE/issues/51) - Several operations failed in an completely empty robot file, now fixed.
+ * Fixed detection of local templates a) not to "bleed" to next test case if there are no empty rows between and b) not to stop looking beyond empty rows
+ * Show error message if file with Mac OS 9 line endings is opened
+ * Bug fixed that resulted in poor variable completions in middle of argument. Now one can properly complete multiple individual variable references inside a single argument.
+
 ## 1.2.0 2013-03-28
 
 * Issues implemented/fixed:
