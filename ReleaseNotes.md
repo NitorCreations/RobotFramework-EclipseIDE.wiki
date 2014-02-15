@@ -1,5 +1,11 @@
 # Release Notes
 
+## 1.4.0 2014-02-15
+
+* Issues implemented/fixed:
+ * [#58](https://github.com/NitorCreations/RobotFramework-EclipseIDE/issues/58) - Support for .robot file format
+ * Add support for new keyword-taking keywords "Run Keyword And Return", "Run Keyword And Return If" and "Run Keyword And Return Status".
+
 ## 1.3.0 2013-09-05
 
 * Issues implemented/fixed:

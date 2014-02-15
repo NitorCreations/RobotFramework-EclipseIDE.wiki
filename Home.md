@@ -2,7 +2,7 @@ Welcome to the RobotFramework-EclipseIDE wiki!
 
 # News
 
-* Version 1.3.0 released 2013-09-05. See [Installation instructions](wiki/Installation) and [Release notes](wiki/ReleaseNotes).
+* Version 1.4.0 released 2014-02-15. See [Installation instructions](wiki/Installation) and [Release notes](wiki/ReleaseNotes).
 
 # What is RobotFramework-EclipseIDE
 
@@ -14,7 +14,7 @@ This plugin helps you to write tests with Robot Framework directly from the comf
 
 # Features
 
-* Support for <code>.txt</code> files using the "two spaces or tab" format
+* Support for <code>.txt</code> and (since 1.4.0) <code>.robot</code> files using the "two spaces or tab" format
 * Syntax coloring (colors configurable since 1.2.0)
 * Hyperlinks to keyword definitions
 * Hyperlinks to global variable definitions
