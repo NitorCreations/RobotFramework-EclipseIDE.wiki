@@ -1,0 +1,1 @@
+According to the Document that we can create a index file like "LibraryName.index" and put it under folder "robot-indices". But actually, only the BuiltIn.index worked. Index files with other name won't work. Why? Do we missed any setting or configuration here?
