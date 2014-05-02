@@ -7,7 +7,7 @@ The opened text file now has syntax highlighting and content assistant for varia
 
 ### Setting Robot editor as default *.txt editor
 
-If most of your *.txt files in your workspace are robot test suites, you might want to consider setting the Robot editor as the default editor for *.txt files. Or alternatively consider renaming your files to use the .robot extension instead (supported starting with robotframework 2.7.6).
+If most of your *.txt files in your workspace are robot test suites, you might want to consider setting the Robot editor as the default editor for *.txt files. Or alternatively consider renaming your files to use the .robot extension instead (supported starting with robotframework 2.7.6 and EclipseIDE plugin version 1.4.0).
 
 Setting the Robot editor as the default editor for *.txt files, choose Window > Preferences from the menu, navigate to General > Editors > File Associations, choose *.txt from the upper list, choose "Robot Framework Textfile Editor" from the lower list, click the "Default" button and finally click OK. After this, to open non-robot test suites as with the regular text editor, right click the file and choose Open With > Text Editor. Once a specific editor has been chosen with the "Open With" procedure, eclipse remembers the editor you used for that file, so you will only have to do it once per file.
 
@@ -18,6 +18,10 @@ Content assistant has two working modes: one for keywords and one for variables.
 When writing a keyword, press <code>Ctrl+Space</code> or <code>alt+Space</code> (_YMMV,  depending on your key mappings_) to activate content assistant for keywords. To get the full listing of keywords available activate the content assistant before typing any characters and choose a keyword from the full listing.
 
 When writing arguments for keywords activating the content assistant allows you to choose from existing variables quickly. Writing few first characters narrows down the options and the whole variables list can be seen by activating the content assistant before you have typed any characters.
+
+### Preferences
+
+Robot Framework can be configured by selecting from the Menu `Window -> Preferences` and then from the left menu `Robot Framework`. There you can select for example what colors the syntax hilight will use and how the table names should be formatted when using content assist.
 
 ### Library support
 
