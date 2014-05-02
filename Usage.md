@@ -19,10 +19,6 @@ When writing a keyword, press <code>Ctrl+Space</code> or <code>alt+Space</code> 
 
 When writing arguments for keywords activating the content assistant allows you to choose from existing variables quickly. Writing few first characters narrows down the options and the whole variables list can be seen by activating the content assistant before you have typed any characters.
 
-### Preferences
-
-Robot Framework can be configured by selecting from the Menu `Window -> Preferences` and then from the left menu `Robot Framework`. There you can select for example what colors the syntax hilight will use and how the table names should be formatted when using content assist.
-
 ### Library support
 
 Currently the robot editor does not automatically detect available keywords and variables imported from libraries in robot test suites. However by including index files listing per-library keywords and variables it can complete those too. In the future we hope to be able to get rid of this manual step.
@@ -30,6 +26,10 @@ Currently the robot editor does not automatically detect available keywords and 
 The index file format is simply a text file with one keyword or variable per line. They should be put in a directory called "robot-indices" directly below the root of the eclipse project your robot test suite files reside in. The file name should be _LibraryName_.index. For supporting keywords and variables built into the Robot Framework itself the filename should be BuiltIn.index.
 
 We have pre-created index files for some libraries and they are included in the git repository. You can [browse them here](https://github.com/NitorCreations/RobotFramework-EclipseIDE/tree/master/plugin/robot-indices). Please note that the versioned directory names exist in the git repository only to allow for storing multiple versions of the same library. So [robot-indices/RobotFramework-2.6.3/BuiltIn.index](https://github.com/NitorCreations/RobotFramework-EclipseIDE/blob/master/plugin/robot-indices/RobotFramework-2.6.3/BuiltIn.index) should go into <code>MyEclipseRobotProject/robot-indices/BuiltIn.index</code> in your project.
+
+## Preferences
+
+Robot Framework can be configured by selecting from the Menu `Window -> Preferences` and then from the left menu `Robot Framework`. There you can select for example what colors the syntax hilight will use and how the table names should be formatted when using content assist.
 
 ## Navigation
 
