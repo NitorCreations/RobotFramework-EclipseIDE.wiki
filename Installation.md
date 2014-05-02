@@ -29,7 +29,7 @@ Then download the jar file of the plugin with the same version as the feature fr
 
 Close your Eclipse and copy the first <code>jar</code> -file to your Eclipse's features directory and the second <code>jar</code> -file to your Eclipse's plugins directory. You can find the feature & plugin directories under your Eclipse installation directory, eg. <code>~/eclipse/features</code> and <code>~/eclipse/plugins</code>.
 
-Restart your Eclipse and you can now open files with Robot IDE. See [usage](Usage) for more information about using the plugin.
+Restart your Eclipse and you can now open files with Robot IDE. See [usage](Usage) for more information about configuring and using the plugin.
 
 #### 1.0.6
 
@@ -37,7 +37,7 @@ Download the [Robot IDE 1.0.6 jar file](https://github.com/downloads/NitorCreati
 
 Close your Eclipse and copy the <code>jar</code> -file to your Eclipse's plugin directory. You can find the plugin directory under your Eclipse installation directory, eg. <code>~/eclipse/plugins</code>.
 
-Restart your Eclipse and you can now open files with Robot IDE. See [usage](Usage) for more information about using the plugin.
+Restart your Eclipse and you can now open files with Robot IDE. See [usage](Usage) for more information about configuring and using the plugin.
 
 ## Uninstallation
 
