@@ -17,7 +17,7 @@ In the Add Repository dialog that appears, enter "RobotFramework-EclipseIDE" for
 5. In the next window, you'll see a list of the tools to be downloaded. Click Next.
 6. Read and accept the license agreements, then click Finish.
 7. When the installation completes, restart Eclipse.
-8. See [usage](Usage) for more information about using the plugin.
+8. See [usage](Usage) for more information about configuring and using the plugin.
 
 ### Installing manually
 
