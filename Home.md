@@ -59,9 +59,9 @@ For a little more detailed description, see [Contributing to the RobotFramework 
 
 The editor and [its code](https://github.com/NitorCreations/RobotFramework-EclipseIDE) is released under the [Apache License 2.0](https://github.com/NitorCreations/RobotFramework-EclipseIDE/blob/master/LICENSE).
 
-# Bugs, enhancements, ideas, questions, patches etc.
+# Bugs, enhancements, ideas, questions, issues, patches etc.
 
-Bug reports, requests for enhancement, ideas, questions patches etc are [all tracked here](issues).
+Bug reports, requests for enhancement, ideas, questions patches etc are [all tracked here](../issues).
 
 # Contact
 
