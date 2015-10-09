@@ -1,5 +1,9 @@
 # Release Notes
 
+## Next release
+
+* If all goes well, at least the [new commits in master since last release](https://github.com/NitorCreations/RobotFramework-EclipseIDE/compare/release...master) will be included in the next release.
+
 ## 1.4.0 2014-02-15
 
 * Issues implemented/fixed:
